@@ -11,7 +11,7 @@ I'm finishing an engineering degree.
 
 Most of what I build started as a tool I needed myself. Lately that means tools for the AI agents I work with every day.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jcislo.web.app-1F2328?style=flat-square)](https://jcislo.web.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jakub_Cisło-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jakub-cis%C5%82o-0b0a63239/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jcislo.web.app-B83227?style=flat-square)](https://jcislo.web.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jakub_Cisło-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jcislo111)
 
 ---
 
