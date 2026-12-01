@@ -15,7 +15,7 @@ Most of what I build started as a tool I needed myself. Lately that means tools 
 
 ---
 
-#### 🧪 Open source
+#### Open source
 
 | Project | What it is |
 |---|---|
@@ -23,7 +23,7 @@ Most of what I build started as a tool I needed myself. Lately that means tools 
 | **[BrudWawa](https://github.com/bobred18/BrudWawa)** | Civic issue reporting for Warsaw. Photograph a problem and Gemini classifies it, rates the threat and suggests the city service. |
 | **[moniooshko](https://github.com/bobred18/moniooshko)** | Generates and scores chord progressions in real time, with playback and MIDI/audio export. PyQt5 + FluidSynth. |
 
-#### 🎮 Games in development
+#### Games in development
 
 | Game | What it is |
 |---|---|
@@ -36,8 +36,3 @@ Most of what I build started as a tool I needed myself. Lately that means tools 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=godot,unity,cs,ts,react,vite,nodejs,firebase,python,java,spring,postgres,docker&perline=13" alt="Godot, Unity, C#, TypeScript, React, Vite, Node, Firebase, Python, Java, Spring, PostgreSQL, Docker">
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bobred18/bobred18/output/snake-dark.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/bobred18/bobred18/output/snake.svg">
-</picture>
