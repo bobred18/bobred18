@@ -20,6 +20,9 @@ Most of what I build started as a tool I needed myself. Lately that means tools 
 | Project | What it is |
 |---|---|
 | **[self-compact](https://github.com/bobred18/self-compact)** | Claude Code plugin: the agent compacts its own context at a phase boundary and resumes from a note it wrote. |
+| **[simulations](https://github.com/bobred18/simulations)** | Research harness that simulates a life day by day (memory decay, mood, dreams, NPCs, constrained web lookups) to test whether lived context produces better ideas than one-shot prompts. Stdlib-only Python. |
+| **[pokemon-showdown-bot](https://github.com/bobred18/pokemon-showdown-bot)** | Gen 9 Random Battle RL bot trained with MaskablePPO and RecurrentPPO on local Pokémon Showdown servers. |
+| **[TerraShare](https://github.com/bobred18/TerraShare)** | Share tModLoader worlds and mod lists with friends over a private Git repo, with per-world locks. Windows PowerShell template. |
 | **[BrudWawa](https://github.com/bobred18/BrudWawa)** | Civic issue reporting for Warsaw. Photograph a problem and Gemini classifies it, rates the threat and suggests the city service. |
 | **[moniooshko](https://github.com/bobred18/moniooshko)** | Generates and scores chord progressions in real time, with playback and MIDI/audio export. PyQt5 + FluidSynth. |
 
