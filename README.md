@@ -30,9 +30,9 @@ Most of what I build started as a tool I needed myself. Lately that means tools 
 
 | Game | What it is |
 |---|---|
-| **Rollionaire** | <img src="https://img.shields.io/badge/closed_playtests-E8A33D?style=flat-square" alt="closed playtests"><br>A beetle rolls a growing ball of junk into its hoard before dawn. The ball is your cargo, your weapon and your weak point. Godot 4 + Jolt, tuned over 30+ recorded playtests. |
-| **nsg** | <img src="https://img.shields.io/badge/in_development-E8A33D?style=flat-square" alt="in development"><br>First-person lunar survival builder. Godot 4. |
-| **Bombeavers** | <img src="https://img.shields.io/badge/prototype-E8A33D?style=flat-square" alt="prototype"><br>2v2 arcade: a bomb-bus that must hold a minimum speed or it explodes. |
+| **Rollionaire** | A beetle rolls a growing ball of junk into its hoard before dawn. The ball is your cargo, your weapon and your weak point. Godot 4 + Jolt, tuned over 30+ recorded playtests. |
+| **nsg** | First-person lunar survival builder. Godot 4. |
+| **Bombeavers** | 2v2 arcade: a bomb-bus that must hold a minimum speed or it explodes. |
 
 ---
 
